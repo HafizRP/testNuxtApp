@@ -1,42 +1,16 @@
-# Nuxt 3 Minimal Starter
+# testNuxtApp
 
-Look at the [Nuxt 3 documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Nuxt 3 full-stack practice app with Tailwind CSS and Prisma, created to explore the Nuxt 3 setup.
 
-## Setup
+## Tech stack
+- Nuxt 3 + Vue 3 + TypeScript
+- Tailwind CSS
+- Prisma
 
-Make sure to install the dependencies:
-
+## Getting started
 ```bash
-# yarn
-yarn install
-
-# npm
 npm install
-
-# pnpm
-pnpm install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`
-
-```bash
 npm run dev
 ```
 
-## Production
-
-Build the application for production:
-
-```bash
-npm run build
-```
-
-Locally preview production build:
-
-```bash
-npm run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+> Archived test project.
